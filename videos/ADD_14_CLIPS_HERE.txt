@@ -1,0 +1,9 @@
+Copy all your MP4 clips into this folder and keep their filenames exactly:
+1.mp4
+2.mp4
+3.mp4
+...
+14.mp4
+
+The player automatically plays them in numerical order, then starts again from 1.mp4.
+No video controls/icons are shown. The clips play muted so browsers allow autoplay.
